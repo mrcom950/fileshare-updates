@@ -1,6 +1,6 @@
 {
   "versionCode": 3,
-  "apkUrl": "https://github.com/mrcom950/fileshare-updates/releases/download/v3/FileShare-v3.apk",
+  "apkUrl": "https://github.com/mrcom950/fileshare-updates/releases/download/v3/Share-debug.apk",
   "forceUpdate": true,
   "message": "FileShare-এর নতুন ভার্সন এসেছে। চালিয়ে যেতে এখনই আপডেট করুন।"
 }
